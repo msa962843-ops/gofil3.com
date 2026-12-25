@@ -1,5 +1,7 @@
-// config.js
-window.API_CONFIG = {
-    URL: 'https://tsdawkagnwtldchuygtv.supabase.co/rest/v1',
-    KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRzZGF3a2Fnbnd0bGRjaHV5Z3R2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAwODM3NTEsImV4cCI6MjA5NTY1OTc1MX0.a8koDAgUJdDQ5PL19ixFb8Ty6WHOfWpdtbs4ajU1mIA' // Gunakan Anon Public Key
+const CONFIG = {
+    // URL Supabase Anda (Bisa dilihat di Project Settings -> API)
+    SUPABASE_URL: 'https://ehhrvswzhirrnrqxmxae.supabase.co',
+    
+    // Anon/Public API Key (Bisa dilihat di Project Settings -> API)
+    SUPABASE_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVoaHJ2c3d6aGlycm5ycXhteGFlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyMjg2NDcsImV4cCI6MjA5NTgwNDY0N30.75vZs3Rn6j7YSlInHpGDN39OGjhywcEBv8j-hawyOlY'
 };
