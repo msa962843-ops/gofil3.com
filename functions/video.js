@@ -41,7 +41,8 @@ export async function onRequest(context) {
     <meta property="og:image" content="${image}" />
     <meta http-equiv="refresh" content="2; url=/player.html?folder=${code}" />
   </head>
-  * { box-sizing: border-box; }
+  <style>
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -144,6 +145,14 @@ export async function onRequest(context) {
     <a href="#">made with ❤️ by G0fil Team</a>
   </footer>
 
+  <script>
+    // spinner tampil 2 detik lalu hilang
+    setTimeout(() => {
+      const spinner = document.getElementById('spinner');
+      spinner.style.opacity = '0';
+      spinner.style.transition = 'opacity 0.3s ease';
+    }, 2000);
+  </script>
   </body>
 </html>`;
 
